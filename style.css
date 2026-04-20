@@ -1,0 +1,63 @@
+:root {
+    --container: 960px;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: sans-serif;
+    background-color: #f4f4f4;
+}
+
+.header {
+    margin: 20px;
+}
+
+#container {
+    display: flex;
+    flex-wrap: wrap;
+    width: var(--container);
+    height: var(--container);
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.square {
+    box-sizing: border-box;
+    border: 0.1px solid #eee; /* Faint grid lines */
+}
+
+.active {
+    background-color: #222;
+}
+
+#size-btn {
+    border: none;
+    padding: 8px 40px;
+    background-color: blue;
+    border-radius: 40px;
+    color: white;
+    font-family: 'poppins;
+
+}
+#size-btn:hover {
+    background-color: rgb(4, 4, 80);
+}
+h1 {
+    text-align: center;
+}
+
+#reset-btn {
+    border: none;
+    padding: 8px 40px;
+    background-color:hwb(345 1% 51%);
+    border-radius: 40px;
+    color: white;
+    font-family: 'poppins;
+
+}
+
+#reset-btn:hover {
+    background-color: rgb(22, 6, 14);
+}
